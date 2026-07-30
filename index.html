@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sally Duru - Computer Engineering Student | Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio website of Sally Duru">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="header" class="site-header">
+    <nav class="nav-container">
+      <a href="#hero" class="logo">SALLY<span class="logo-dot">.</span>DURU</a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="hero-greeting">Hello! 👋</p>
+        <h1 class="hero-name">I'm <span class="accent">Sally Duru</span></h1>
+        <p class="hero-title">Computer Engineering Student | Aspiring Software Developer</p>
+
+        <div class="hero-socials">
+          <a href="mailto:sallyduru63@gmail.com" aria-label="Email" class="social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path><path d="M3 7l9 6l9 -6"></path></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sally-duru/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M8 11v5"></path><path d="M8 8v.01"></path><path d="M12 16v-5"></path><path d="M16 16v-3a2 2 0 1 0 -4 0"></path><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="about" class="section">
+      <div class="section-inner grid-layout">
+        <div class="section-label">
+          <h2 class="section-heading">About Me</h2>
+          <div class="heading-bar"></div>
+        </div>
+        <div class="section-body">
+          <p class="lead-text">
+            I am a sophomore Computer Engineering student with a strong interest in how software and hardware work together to build efficient,
+            reliable systems. I enjoy structured problem-solving, learning new technologies, and strengthening my technical foundation.
+            Currently, I am focused on building meaningful projects and gaining hands-on experience through internships and collaborative work
+          </p>
+          <div class="skill-chips">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Python</span>
+            <span class="chip">C++</span>
+            <span class="chip">Java</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="projects" class="section">
+      <div class="section-inner grid-layout">
+        <div class="section-label">
+          <h2 class="section-heading">Projects</h2>
+          <div class="heading-bar"></div>
+        </div>
+        <div class="section-body">
+          <div class="project-grid">
+
+            <div class="project-card">
+              <span class="project-index">01</span>
+              <h3 class="project-title">Ultrasonic Distance-Based Parking Assistance System</h3>
+              <p class="project-desc">A microcontroller-based parking assistance prototype that detects nearby objects and provides real-time visual and audio
+                feedback using LEDs, an LCD display, and a piezo buzzer. Designed to simulate practical embedded safety systems through
+                integrated sensor and output control.</p>
+              <div class="tag-list">
+                <span class="tag">C++</span>
+                <span class="tag">Circuit Design</span>
+                <span class="tag">Debugging &amp; Testing</span>
+                <span class="tag">Embedded Systems Fundamentals</span>
+              </div>
+            </div>
+
+            <div class="project-card project-card--linked">
+              <span class="project-index">02</span>
+              <h3 class="project-title">Bite The World</h3>
+              <p class="project-desc">A multipage website for a fictional international cooking event, featuring light/dark mode, a dynamic FAQ page, event scheduling,
+                and RSVP functionality. Focused on clean UI, smooth user experience, and well-structured, maintainable front-end code.</p>
+              <div class="tag-list">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">UI/UX Design</span>
+              </div>
+              <a href="https://bite-the-world.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+              </a>
+            </div>
+
+            <div class="project-card project-card--linked">
+              <span class="project-index">03</span>
+              <h3 class="project-title">Savvy Sous-Chef AI Chatbot</h3>
+              <p class="project-desc">AI-powered culinary assistant that generates creative recipes from limited ingredients and guides users with step-by-step cooking instructions through conversational interaction.</p>
+              <div class="tag-list">
+                <span class="tag">Prompt Engineering</span>
+                <span class="tag">User Testing</span>
+                <span class="tag">Conversational Design</span>
+              </div>
+              <a href="https://aistudio.instagram.com/ai/892427573617724/?utm_source=share" target="_blank" rel="noopener noreferrer" class="btn-primary project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+              </a>
+            </div>
+
+            <div class="project-card">
+              <span class="project-index">04</span>
+              <h3 class="project-title">PhishGuard</h3>
+              <p class="project-desc">Chrome extension that that provides real-time phishing detection in Gmail. It analyzes emails and generates a 0-100
+                risk score accompanied by insights into potential threats. The results are seamlessly integrated into the Gmail interface through
+                a non-intrusive, color-coded badge, enabling users to assess email credibility instantly without disrupting their workflow.</p>
+              <div class="tag-list">
+                <span class="tag">TypeScript</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Vite</span>
+                <span class="tag">OpenRouter AI</span>
+                <span class="tag">Chrome Extension API(Manifest V3)</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JSON</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="experience" class="section">
+      <div class="section-inner grid-layout">
+        <div class="section-label">
+          <h2 class="section-heading">Experience</h2>
+          <div class="heading-bar"></div>
+        </div>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-header">
+                  <div>
+                    <h3 class="timeline-role">Telecommunications Chair</h3>
+                    <p class="timeline-org">National Society of Black Engineers (NSBE)</p>
+                  </div>
+                  <span class="timeline-date">Jan. 2025 - Present</span>
+                </div>
+                <ul class="timeline-list">
+                  <li>Manage chapter communications with 100+ members through Social Media announcements</li>
+                  <li>Answer inquiries from members and other student organizations</li>
+                  <li>Maintain the chapter&rsquo;s main communication platforms (LinkedIn, LinkTree, Discord)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="education" class="section">
+      <div class="section-inner grid-layout">
+        <div class="section-label">
+          <h2 class="section-heading">Education</h2>
+          <div class="heading-bar"></div>
+        </div>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-header">
+                  <div>
+                    <h3 class="timeline-role">Bachelor of Science in Computer Engineering</h3>
+                    <p class="timeline-org">The University of Texas at Dallas (UTD)</p>
+                  </div>
+                  <span class="timeline-date">May 2024 - Present</span>
+                </div>
+                <ul class="timeline-list">
+                  <li>3.8 GPA</li>
+                  <li>Deans List Fall 2024 and Spring 2025</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3 class="footer-name">Sally Duru</h3>
+        <p class="footer-title">Computer Engineering Student | Aspiring Software Developer</p>
+        <div class="footer-socials">
+          <a href="mailto:sallyduru63@gmail.com" aria-label="Email" class="social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path><path d="M3 7l9 6l9 -6"></path></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sally-duru/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M8 11v5"></path><path d="M8 8v.01"></path><path d="M12 16v-5"></path><path d="M16 16v-3a2 2 0 1 0 -4 0"></path><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 Sally Duru. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
